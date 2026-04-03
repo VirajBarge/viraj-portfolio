@@ -6,11 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am currently co-founder of CallHQ.ai, building real-time voice AI for
-          businesses. I am a technologist at heart with strong business judgment—
-          I enjoy going from product strategy to hands-on engineering. My background
-          spans leadership at Adobe, founding Broki and CallHQ, and shipping
-          full-stack products end to end.
+          I am a Full Stack Developer specializing in mobile development, with a keen focus on AI automation platforms. I possess strong expertise in React Native for cross-platform mobile applications and Node.js for backend services, along with workflow automation skills using N8N.
         </p>
       </div>
     </div>

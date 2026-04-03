@@ -1,0 +1,130 @@
+.techstack-section {
+  padding: 80px 0;
+  text-align: center;
+  /* background: #000; */
+  position: relative;
+}
+
+.techstack-title {
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 60px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.techstack-carousel-wrapper {
+  position: relative;
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.techstack-fade-left,
+.techstack-fade-right {
+  position: absolute;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.techstack-fade-left {
+  left: 0;
+  background: linear-gradient(to right, #000, transparent);
+}
+
+.techstack-fade-right {
+  right: 0;
+  background: linear-gradient(to left, #000, transparent);
+}
+
+.techstack-embla {
+  overflow: hidden;
+  width: 100%;
+}
+
+.techstack-container {
+  display: flex;
+  gap: 16px;
+  padding: 10px 0;
+  width: fit-content;
+}
+
+.animate-scroll {
+  animation: scroll-left 40s linear infinite;
+}
+
+.animate-scroll-slow {
+  animation: scroll-right 40s linear infinite;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.techstack-chip {
+  flex: 0 0 auto;
+  padding: 12px 24px;
+  border-radius: 50px;
+  background: rgba(39, 39, 42, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  min-width: fit-content;
+}
+
+.techstack-text {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .techstack-section {
+    padding: 60px 20px;
+  }
+
+  .techstack-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+
+  .techstack-fade-left,
+  .techstack-fade-right {
+    width: 60px;
+  }
+
+  .techstack-container {
+    gap: 12px;
+  }
+
+  .techstack-chip {
+    padding: 10px 20px;
+  }
+
+  .techstack-text {
+    font-size: 0.9rem;
+  }
+}
